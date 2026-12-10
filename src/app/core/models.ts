@@ -1,5 +1,6 @@
 export type ModelProvider = 'OpenAI' | 'Anthropic' | 'Google' | 'Meta' | 'Mistral' | 'DeepSeek' | 'xAI' | 'Other';
-export type ModelModality = 'text' | 'multimodal' | 'code' | 'image' | 'audio';
+export type ModelModality = 'text' | 'multimodal' | 'image' | 'audio';
+export type ModelCapability = 'code' | 'reasoning' | 'vision' | 'tool-use';
 
 export interface BenchmarkScore {
   benchmark: string;
@@ -14,8 +15,10 @@ export interface AiModel {
   releaseDate: string;
   contextWindow: number;
   modalities: ModelModality[];
+  capabilities: ModelCapability[];
   benchmarks: BenchmarkScore[];
   elo?: number;
+  recency?: 'frontier' | 'legacy';
   description: string;
 }
 

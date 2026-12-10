@@ -23,9 +23,18 @@ The maximum amount of text, measured in tokens, that an **AI Model** can conside
 _Avoid_: token limit, max tokens, memory
 
 **Modality**:
-A kind of content or usage an **AI Model** supports, such as text, image, audio, or code;
-`multimodal` denotes support for more than one content kind.
+A content kind an **AI Model** natively handles, e.g. text, image, audio; `multimodal`
+means more than one.
 _Avoid_: capability, feature, input type
+
+**Capability**:
+A functional strength such as code or reasoning, distinct from **Modality**.
+_Avoid_: modality, skill
+
+**Recency**:
+Whether an **AI Model** is considered current frontier or legacy, shown as a badge
+derived from release date and standing.
+_Avoid_: new/old
 
 **Benchmark**:
 A standardised evaluation used to measure an **AI Model**'s capability.
@@ -63,7 +72,6 @@ A constraint that narrows the **Catalog** to **AI Models** matching a facet such
 _Avoid_: search, query
 
 **Frontier Model**:
-A loosely defined label for the most capable current **AI Models**; it is not a stored
-attribute in the **Catalog**. Prefer **AI Model** unless a capability claim is backed by a
-**Benchmark Score** or **ELO**.
+A loosely defined label for the most capable current **AI Models**; in this context it is
+a derived **Recency** badge, not a stored field.
 _Avoid_: top model, best model

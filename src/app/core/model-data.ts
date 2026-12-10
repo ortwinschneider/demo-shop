@@ -8,8 +8,10 @@ export const MODELS: AiModel[] = [
     releaseDate: '2024-05-13',
     contextWindow: 128000,
     modalities: ['multimodal'],
+    capabilities: ['reasoning', 'vision'],
     benchmarks: [{ benchmark: 'MMLU', score: 88.7 }, { benchmark: 'GPQA', score: 53.6 }, { benchmark: 'MATH', score: 76.6 }],
     elo: 1314,
+    recency: 'frontier',
     description: 'Flagship multimodal model with strong reasoning and vision.'
   },
   {
@@ -18,9 +20,11 @@ export const MODELS: AiModel[] = [
     provider: 'Anthropic',
     releaseDate: '2024-06-20',
     contextWindow: 200000,
-    modalities: ['multimodal', 'code'],
+    modalities: ['multimodal'],
+    capabilities: ['code', 'reasoning'],
     benchmarks: [{ benchmark: 'MMLU', score: 88.3 }, { benchmark: 'GPQA', score: 59.4 }, { benchmark: 'SWE-bench', score: 49 }],
     elo: 1305,
+    recency: 'frontier',
     description: 'Balanced model excelling at coding and agentic tasks.'
   },
   {
@@ -30,8 +34,10 @@ export const MODELS: AiModel[] = [
     releaseDate: '2024-12-11',
     contextWindow: 1000000,
     modalities: ['multimodal'],
+    capabilities: ['reasoning'],
     benchmarks: [{ benchmark: 'MMLU', score: 87.2 }, { benchmark: 'MMMU', score: 70.7 }],
     elo: 1288,
+    recency: 'frontier',
     description: 'Fast, long-context multimodal model.'
   },
   {
@@ -40,9 +46,11 @@ export const MODELS: AiModel[] = [
     provider: 'DeepSeek',
     releaseDate: '2024-12-26',
     contextWindow: 128000,
-    modalities: ['text', 'code'],
+    modalities: ['text'],
+    capabilities: ['code', 'reasoning'],
     benchmarks: [{ benchmark: 'MMLU', score: 88.5 }, { benchmark: 'MATH', score: 90.2 }],
     elo: 1295,
+    recency: 'frontier',
     description: 'Open MoE model with strong math and code performance.'
   }
 ];
